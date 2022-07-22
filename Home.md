@@ -1,1 +1,3 @@
-Welcome to the FCS wiki!
+* OS
+* XAMPPのバージョン
+* Pythonのバージョン
