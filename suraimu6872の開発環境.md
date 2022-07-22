@@ -4,6 +4,6 @@
 * Python 3.9.7
 
 家のPC
-* OS Windows10Pro
+* OS Windows10home
 * xampp インストールしてない気がする
 * Python ?
